@@ -13,6 +13,10 @@ import shutil
 import tempfile
 import re
 
+# Force UTF-8 output so Unicode symbols work in all terminals
+if hasattr(sys.stdout, 'reconfigure'):
+    sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+
 # ── Paths ────────────────────────────────────────────────────────────────────
 
 SCRIPT_DIR   = os.path.dirname(os.path.abspath(__file__))
@@ -155,7 +159,7 @@ def print_exercise_header(ex, number, total):
 
 def print_info(ex):
     if ex["info"] and os.path.exists(ex["info"]):
-        with open(ex["info"], "r") as f:
+        with open(ex["info"], "r", encoding="utf-8") as f:
             content = f.read()
         # Strip markdown headers for cleaner terminal display
         content = re.sub(r'^#+\s*', '', content, flags=re.MULTILINE)
@@ -283,7 +287,7 @@ def cmd_hint(n):
     if not ex["info"] or not os.path.exists(ex["info"]):
         print(c(YELLOW, "No hint available for this exercise."))
         return
-    with open(ex["info"], "r") as f:
+    with open(ex["info"], "r", encoding="utf-8") as f:
         content = f.read()
     # Extract the HINT section
     match = re.search(r'## Hint\s+(.*?)(?=^##|\Z)', content, re.DOTALL | re.MULTILINE)
