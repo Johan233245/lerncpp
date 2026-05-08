@@ -1,0 +1,4 @@
+Name: Emma
+Age: 21
+GPA: 3.8
+Honour roll: true

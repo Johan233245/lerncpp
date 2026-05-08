@@ -1,0 +1,3 @@
+After adding: 10 20 30 40 50
+Size: 5
+After removing last: 10 20 30 40

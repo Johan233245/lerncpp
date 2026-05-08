@@ -1,0 +1,4 @@
+Score: 250
+Price: 19.99
+Grade: A
+Alive: true

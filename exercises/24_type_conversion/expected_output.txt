@@ -1,0 +1,4 @@
+Integer division: 3
+Real division: 3.5
+double to int: 9
+int to double: 4.0

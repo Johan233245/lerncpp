@@ -1,0 +1,6 @@
+5 == 5: true
+5 != 3: true
+3 < 5: true
+5 > 8: false
+true && false: false
+true || false: true

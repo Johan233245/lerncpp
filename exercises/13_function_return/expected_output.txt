@@ -1,0 +1,4 @@
+square(7) = 49
+max(4, 9) = 9
+is_even(6) = true
+is_even(7) = false

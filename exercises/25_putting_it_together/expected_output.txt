@@ -1,0 +1,6 @@
+=== Grade Report ===
+Alice  : 92 (A)
+Bob    : 74 (C)
+Carol  : 88 (B)
+Dave   : 55 (F)
+Class average: 77.25

@@ -1,0 +1,5 @@
+Message: Hello, World!
+Length: 13
+First char: H
+Substring: Hello
+Contains 'World': true

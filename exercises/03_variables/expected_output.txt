@@ -1,0 +1,4 @@
+Name: Alex
+Age: 20
+Height: 1.75
+Passed: true

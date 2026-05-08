@@ -1,0 +1,4 @@
+Value: 42
+Address is not null: true
+Via pointer: 42
+After change: 99
